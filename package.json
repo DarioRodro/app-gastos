@@ -3,11 +3,14 @@
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
+    "@types/jest": "30.0.0",
     "drizzle-orm": "^0.45.4",
     "expo": "~58.0.25",
     "expo-crypto": "~58.0.9",
     "expo-sqlite": "~58.0.19",
     "expo-status-bar": "~58.0.5",
+    "jest": "~30.5.2",
+    "jest-expo": "~58.0.16",
     "react": "19.3.0",
     "react-native": "0.88.1"
   },
@@ -22,7 +25,11 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "db:generate": "drizzle-kit generate"
+    "db:generate": "drizzle-kit generate",
+    "test": "jest"
+  },
+  "jest": {
+    "preset": "jest-expo"
   },
   "private": true,
   "allowScripts": {
